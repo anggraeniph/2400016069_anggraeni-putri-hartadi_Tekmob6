@@ -1,0 +1,33 @@
+name: pelaporan_lapangan_069
+description: Aplikasi Pelaporan Lapangan Sederhana - Modul 6 Praktikum Mobile
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # Persistensi Data
+  shared_preferences: ^2.2.0
+  sqflite: ^2.3.0
+  path: ^1.8.3
+
+  # Hardware Features
+  image_picker: ^1.0.4
+  geolocator: ^10.1.0
+
+  # UI Helpers
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
